@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "AB pro",
+    "slug": "ab-pro",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.abpro.app"
+    }
+  }
+}
